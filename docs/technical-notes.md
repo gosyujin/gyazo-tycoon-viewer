@@ -13,9 +13,9 @@ README.md から移動した注意事項。
 
 ## 公開・デプロイ(2026-10-18 のメモより。設定画面では再確認していない)
 
-- 本番の URL は `https://note.gosyujin.com/gyazo-tycoon-viewer/`(`github.io` からのリダイレクト先)。Dropbox App Console の Redirect URI もこの URL。README の `https://<user>.github.io/...` は例のまま。
+- 本番の URL は `https://gosyujin.com/gyazo-tycoon-viewer/`(`github.io` からのリダイレクト先)。Dropbox App Console の Redirect URI もこの URL。README の `https://<user>.github.io/...` は例のまま。
 - GitHub Pages の公開元は「GitHub Actions」(2026-10-05 に手で切り替えた)。`main` への push で `.github/workflows/deploy-pages.yml` が走り、反映まで 1〜2 分。
-- `note.gosyujin.com` には複数の個人アプリが同一オリジンで同居し、`localStorage` を共有する(scrapbox-tycoon の PAT、Gist 用の PAT、このアプリの Dropbox トークンなど)。同居アプリの1つで XSS が起きると全部読み取られる。CSP と `app.js` の分離はこのための PR #10(マージ済み。下の「CSP(meta)と外部 script」と「未検証」を参照)。
+- `gosyujin.com` には複数の個人アプリが同一オリジンで同居し、`localStorage` を共有する(scrapbox-tycoon の PAT、Gist 用の PAT、このアプリの Dropbox トークンなど)。同居アプリの1つで XSS が起きると全部読み取られる。CSP と `app.js` の分離はこのための PR #10(マージ済み。下の「CSP(meta)と外部 script」と「未検証」を参照)。
 
 ## Dropbox には書かない
 

@@ -2,7 +2,7 @@
 
 ## 背景
 
-`https://note.gosyujin.com/` には複数の個人アプリが**同一オリジン**で同居し、`localStorage` を共有する
+`https://gosyujin.com/` には複数の個人アプリが**同一オリジン**で同居し、`localStorage` を共有する
 (scrapbox-tycoon の PAT、Gist 用 PAT、Dropbox のトークンなど)。このアプリは Dropbox のトークンを持つ。
 **同居アプリのどれか 1 つで XSS や外部スクリプトの改ざんが起きると、全部のトークンが読み取られる。**
 そのため「実行できるスクリプト」と「通信できる先」を CSP で絞り、外部から読む script には SRI を付ける。
